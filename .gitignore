@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Сгенерированные данные (большие файлы)
+maneuver_dataset_sumo.csv
+policy_model.npz
+comparison_results.csv
+
+# Папка с графиками (можно сгенерировать заново)
+plots/
+
+# Файлы SUMO (генерируются, не храним)
+highway.net.xml
+highway.rou.xml
+highway.sumocfg
+
+# IDE
+.vscode/
+.idea/
+
+# Временные файлы
+*.log
+*.tmp
